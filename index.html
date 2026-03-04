@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Duna de libros</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 01;
+    }
+
+    header, footer {
+      background: #cea2e7;
+      color: #fff;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding: 1rem 0;
+      background-color: #c17ee8;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 22px;
+      display: inline-block;
+      font-weight: 600;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      box-shadow: 0 3px 6px rgba(187, 122, 231, 0.3);
+      position: relative;
+      overflow: hidden;
+      user-select: none;
+    }
+
+    nav a:nth-child(1) {
+      background: linear-gradient(45deg, #c086f0, #bc6cd4);
+      box-shadow: 0 5px 15px rgba(199, 122, 235, 0.6);
+    }
+    nav a:nth-child(1):hover {
+      background-position: right center;
+      box-shadow: 0 7px 20px rgba(197, 134, 216, 0.8);
+      transform: scale(1.05);
+    }
+
+    nav a:nth-child(2) {
+      background-color: #b979e7;
+      border: 2px solid #9b59b6;
+      color: #d8bfd8;
+    }
+    nav a:nth-child(2):hover {
+      background-color: #9b59b6;
+      color: white;
+      box-shadow: 0 0 10px #9b59b6;
+      border-color: white;
+      transform: translateY(-3px);
+    }
+
+    nav a:nth-child(3) {
+      background-color: #be7ff1;
+      box-shadow: 0 0 8px #c276da;
+    }
+    nav a:nth-child(3):hover {
+      box-shadow: 0 0 15px #fd8bfd, 0 0 30px #ba7cd6;
+      transform: scale(1.1);
+    }
+
+    nav a:nth-child(4) {
+      background-color: #c87ff3;
+      position: relative;
+      overflow: visible;
+    }
+    nav a:nth-child(4)::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #fff;
+      font-size: 18px;
+      transition: transform 0.3s ease;
+    }
+    nav a:nth-child(4):hover::before {
+      transform: translateY(-50%) scale(1.4);
+      color: #d786f0;
+    }
+    nav a:nth-child(4):hover {
+      background-color: #ec6ddb;
+      box-shadow: 0 0 12px #b778db;
+    }
+
+    nav a:nth-child(5) {
+      background-color: #c49af5;
+      box-shadow: 0 3px 10px #c990eb;
+      animation: pulse 4s infinite;
+    }
+    nav a:nth-child(5):hover {
+      background-color: #bf72ec;
+      box-shadow: 0 5px 20px #bc70df;
+      animation-play-state: paused;
+      transform: scale(1.08);
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 0 10px #c97bc9, 0 0 20px #ae6fd3;
+      }
+      50% {
+        box-shadow: 0 0 20px #804a91, 0 0 40px #c477e2;
+      }
+    }
+
+    nav a:nth-child(6) {
+      background-color: transparent;
+      border: 2px solid #b570e0;
+      color: #b16edb;
+      padding-bottom: 14px;
+      position: relative;
+    }
+    nav a:nth-child(6)::after {
+      content: "";
+      position: absolute;
+      bottom: 5px;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: #b175d6;
+      transition: width 0.4s ease;
+      border-radius: 5px;
+    }
+    nav a:nth-child(6):hover {
+      color: #c977d8;
+      border-color: #cf77df;
+    }
+    nav a:nth-child(6):hover::after {
+      width: 100%;
+    }
+    nav a:focus {
+      outline: 2px solid #fff;
+      outline-offset: 2px;
+    }
+
+    main {
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .libro {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .libro img {
+      max-width: 150px;
+      height: auto;
+      margin-bottom: 10px;
+      border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(187, 122, 231, 0.3);
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Duna de libros</h1>
+    <p>Descubre, lee y imagina</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="catalogo.html">Catálogo</a>
+    <a href="contacto.html">contacto</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="login.html">Iniciar sesión</a>
+    <a href="registro.html">Crear cuenta</a>
+  </nav>
+
+  <main>
+    <h2>Libros Destacados</h2>
+
+    <div class="libro">
+      <h3>El Principito</h3>
+      <img src="el principito.jpeg" alt="El Principito" />
+      <p>Autor: Antoine de Saint-Exupéry</p>
+      <p>Un clásico de la literatura universal que enseña sobre la importancia de las cosas simples y esenciales.</p>
+    </div>
+
+    <div class="libro">
+      <h3>Cien Años de Soledad</h3>
+      <img src="cien años de soledad.jpeg" alt="Cien Años de Soledad" />
+      <p>Autor: Gabriel García Márquez</p>
+      <p>Una novela emblemática del realismo mágico que narra la historia de la familia Buendía en Macondo.</p>
+    </div>
+
+    <div class="libro">
+      <h3>Don Quijote de la Mancha</h3>
+      <img src="don quijote de la mancha.jpeg" alt="Don Quijote de la Mancha" />
+      <p>Autor: Miguel de Cervantes</p>
+      <p>La obra más importante de la literatura española, que relata las aventuras de un caballero idealista.</p>
+    </div>
+
+    <div class="libro">
+      <h3>1984</h3>
+      <img src="1984.jpg" alt="1984" />
+      <p>Autor: George Orwell</p>
+      <p>Una novela distópica que explora los peligros del totalitarismo y la vigilancia extrema.</p>
+    </div>
+
+    <div class="libro">
+      <h3>La Sombra del Viento</h3>
+      <img src="la sombra.jpg" alt="La Sombra del Viento" />
+      <p>Autor: Carlos Ruiz Zafón</p>
+      <p>Un misterio literario ambientado en la Barcelona de la posguerra, con secretos y libros olvidados.</p>
+    </div>
+
+    <div class="libro">
+      <h3>Orgullo y Prejuicio</h3>
+      <img src="orgullo y perjucio.jpeg" alt="Orgullo y Prejuicio" />
+      <p>Autor: Jane Austen</p>
+      <p>Una novela romántica clásica que explora las costumbres y la sociedad inglesa del siglo XIX.</p>
+    </div>
+
+    <div class="libro">
+      <h3>El Hobbit</h3>
+      <img src="el hobbit.jpg" alt="El Hobbit" />
+      <p>Autor: J.R.R. Tolkien</p>
+      <p>Una aventura fantástica que sigue al hobbit Bilbo Bolsón en un viaje lleno de peligros y tesoros.</p>
+    </div>
+
+    <div class="libro">
+      <h3>Fahrenheit 451</h3>
+      <img src="fahrenheit.jpg" alt="Fahrenheit 451" />
+      <p>Autor: Ray Bradbury</p>
+      <p>Un futuro distópico donde los libros están prohibidos y los "bomberos" queman cualquier texto encontrado.</p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>&copy; Biblioteca. Todos los derechos compartidos.</p>
+  </footer>
+</body>
+</html>
